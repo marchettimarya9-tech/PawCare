@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="PawCare: friendly and practical dog care tips for everyday pet owners." name="description"/>
+  <title>
+   Contact | PawCare
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <div class="container topbar">
+    <a class="brand" href="index.html">
+     <span class="brand-mark">
+      ♥
+     </span>
+     PawCare
+    </a>
+    <span class="byline">
+     A dog care &amp; pet tips website by Marya Marchetti
+    </span>
+   </div>
+   <nav aria-label="Main navigation" class="main-nav">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="nutrition.html">
+     Nutrition
+    </a>
+    <a href="exercise.html">
+     Exercise &amp; Play
+    </a>
+    <a href="grooming.html">
+     Grooming
+    </a>
+    <a href="health.html">
+     Health &amp; Care
+    </a>
+    <a href="tips.html">
+     Pet Tips
+    </a>
+    <a href="services.html">
+     Support Services
+    </a>
+    <a aria-current="page" href="contact.html">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <section aria-label="PawCare dog illustration banner" class="hero compact">
+   <div class="container hero-inner">
+    <p class="eyebrow">
+     PawCare · By Marya Marchetti
+    </p>
+    <h1>
+     Contact
+    </h1>
+    <p>
+     Questions about dog care? Get in touch.
+    </p>
+   </div>
+  </section>
+  <main id="main-content">
+   <section class="section">
+    <div class="container info-panel">
+     <h2>
+      Send us a message
+     </h2>
+     <p>
+      Fields marked * are required. This is a demonstration form; messages are not sent.
+     </p>
+     <form action="contact.html" method="get">
+      <label for="name">
+       Full name *
+      </label>
+      <input autocomplete="name" id="name" minlength="2" name="name" required=""/>
+      <label for="email">
+       Email *
+      </label>
+      <input autocomplete="email" id="email" name="email" required="" type="email"/>
+      <label for="phone">
+       Phone (optional, 10 digits)
+      </label>
+      <input id="phone" name="phone" pattern="[0-9]{10}" title="Enter 10 digits without spaces" type="tel"/>
+      <label for="dog">
+       Dog's name
+      </label>
+      <input id="dog" name="dog"/>
+      <label for="topic">
+       Reason for contacting *
+      </label>
+      <select id="topic" name="topic" required="">
+       <option value="">
+        Choose a topic
+       </option>
+       <option>
+        Nutrition
+       </option>
+       <option>
+        Grooming
+       </option>
+       <option>
+        Exercise
+       </option>
+       <option>
+        Other
+       </option>
+      </select>
+      <label for="message">
+       Message *
+      </label>
+      <textarea id="message" minlength="10" name="message" required="" rows="5"></textarea>
+      <button class="button" type="submit">
+       Submit
+      </button>
+     </form>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="container footer-inner">
+    <p>
+     © 2026 PawCare · Created by Marya Marchetti
+    </p>
+    <p>
+     Original site illustrations · General pet care information only
+    </p>
+   </div>
+  </footer>
+ </body>
+</html>

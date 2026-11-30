@@ -1,0 +1,402 @@
+/* PawCare — original student website stylesheet */
+:root {
+  --forest: #284d3e;
+  --sage: #6d8e73;
+  --cream: #fbf9f3;
+  --ink: #2d3b32;
+  --light: #e9f0e5;
+  --peach: #f4e7d6;
+  --white: #fff;
+  --shadow: 0 12px 35px rgba(39,76,56,.09);
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--cream);
+  font-family: Arial,Helvetica,sans-serif;
+  color: var(--ink);
+  line-height: 1.65;
+}
+a {
+  color: var(--forest);
+}
+a:focus-visible {
+  outline: 3px solid #e1a95c;
+  outline-offset: 4px;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+.container {
+  width: min(1100px,92%);
+  margin-inline: auto;
+}
+.site-header {
+  background: #fff;
+}
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 0;
+}
+.brand {
+  font-weight: 800;
+  font-size: 1.45rem;
+  letter-spacing: -.035em;
+  text-decoration: none;
+  color: var(--forest);
+}
+.brand-mark {
+  color: #a96b41;
+}
+.byline {
+  font-size: .83rem;
+  color: #64796a;
+}
+.main-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  border-top: 1px solid #e7ebe3;
+  border-bottom: 1px solid #e7ebe3;
+  padding: 7px 12px;
+  background: #fff;
+}
+.main-nav a {
+  display: block;
+  padding: 9px 13px;
+  border-radius: 999px;
+  color: var(--forest);
+  font-weight: 700;
+  text-decoration: none;
+  font-size: .89rem;
+}
+.main-nav a:hover,.main-nav a[aria-current=page] {
+  background: var(--light);
+}
+.hero {
+  min-height: 440px;
+  background: linear-gradient(90deg,rgba(250,248,237,.97) 0%,rgba(250,248,237,.87) 39%,rgba(250,248,237,.04) 69%),url("images/dog-banner.svg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+.hero.compact {
+  min-height: 275px;
+  background-position: center 49%;
+}
+.hero-inner {
+  padding: 55px 0;
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: .2em;
+  font-weight: 800;
+  font-size: .77rem;
+  color: #587e60;
+  margin: 0 0 12px;
+}
+.hero h1 {
+  font-family: Georgia,serif;
+  color: var(--forest);
+  font-size: clamp(2.4rem,5vw,4.5rem);
+  line-height: 1.08;
+  letter-spacing: -.04em;
+  max-width: 660px;
+  margin: 0 0 17px;
+}
+.hero p {
+  max-width: 560px;
+  font-size: 1.08rem;
+  margin: 0 0 24px;
+}
+.button {
+  display: inline-block;
+  background: var(--forest);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 12px 25px;
+}
+.button:hover {
+  background: #3c6851;
+}
+.section {
+  padding: 65px 0;
+}
+.section.muted {
+  background: #f0f2e9;
+}
+.section-header {
+  margin: 0 auto 32px;
+  text-align: center;
+  max-width: 740px;
+}
+.section h2,.intro h2 {
+  font-family: Georgia,serif;
+  font-size: clamp(1.9rem,3vw,2.6rem);
+  line-height: 1.2;
+  color: var(--forest);
+  margin: 0 0 15px;
+}
+.section-header p {
+  margin: 0;
+  color: #596e60;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 22px;
+}
+.card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.card img {
+  width: 100%;
+  aspect-ratio: 1.72;
+  object-fit: cover;
+}
+.card-body {
+  padding: 22px;
+}
+.card h3 {
+  margin: 0 0 8px;
+  color: var(--forest);
+  font-size: 1.22rem;
+}
+.card p {
+  margin: 0 0 15px;
+  color: #586b5d;
+}
+.text-link {
+  font-weight: 800;
+  text-decoration: none;
+}
+.text-link:hover {
+  text-decoration: underline;
+}
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 52px;
+  align-items: center;
+}
+.intro-art {
+  padding: 25px;
+  background: #e7eedf;
+  border-radius: 25px;
+}
+.intro-art img {
+  border-radius: 17px;
+}
+.intro p {
+  color: #536858;
+}
+.feature-list {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 17px;
+}
+.feature {
+  border-left: 4px solid #94b29a;
+  padding: 8px 18px;
+  background: #fff;
+  border-radius: 0 12px 12px 0;
+}
+.feature strong {
+  display: block;
+  color: var(--forest);
+}
+.feature p {
+  margin: 5px 0;
+  font-size: .93rem;
+}
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.info-panel {
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  padding: 28px;
+}
+.info-panel h2 {
+  font-size: 1.55rem;
+}
+.info-panel ul {
+  margin: 0;
+  padding-left: 21px;
+}
+.info-panel li {
+  margin-bottom: 9px;
+}
+.note {
+  padding: 17px 21px;
+  background: var(--peach);
+  border-radius: 12px;
+  margin-top: 28px;
+}
+.callout {
+  text-align: center;
+  max-width: 780px;
+  margin-inline: auto;
+}
+.site-footer {
+  background: #244437;
+  color: #edf5ed;
+  padding: 30px 0;
+}
+.site-footer .footer-inner {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.site-footer p {
+  margin: 0;
+  font-size: .88rem;
+}
+.site-footer a {
+  color: #fff;
+}
+.small {
+  font-size: .9rem;
+  color: #677869;
+}
+.coming-soon {
+  min-height: 290px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+.coming-soon p {
+  max-width: 650px;
+  margin-inline: auto;
+}
+@media (max-width:800px) {
+  .cards,.feature-list {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .intro,.content-grid {
+    grid-template-columns: 1fr;
+  }
+  .intro {
+    gap: 27px;
+  }
+  .hero {
+    background-position: 62% center;
+  }
+  .hero.compact {
+    background-position: 65% center;
+  }
+}
+@media (max-width:580px) {
+  .topbar {
+    flex-direction: column;
+    text-align: center;
+    gap: 3px;
+    padding: 12px 0;
+  }
+  .main-nav {
+    gap: 1px;
+    padding: 5px;
+  }
+  .main-nav a {
+    padding: 8px 10px;
+    font-size: .82rem;
+  }
+  .hero {
+    min-height: 390px;
+    background: linear-gradient(90deg,rgba(250,248,237,.95),rgba(250,248,237,.76)),url("images/dog-banner.svg") 66% center/cover no-repeat;
+  }
+  .hero.compact {
+    min-height: 245px;
+  }
+  .hero-inner {
+    padding: 42px 0;
+  }
+  .hero h1 {
+    font-size: 2.6rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+  .section {
+    padding: 45px 0;
+  }
+  .cards,.feature-list {
+    grid-template-columns: 1fr;
+  }
+  .card img {
+    aspect-ratio: 2;
+  }
+  .info-panel {
+    padding: 22px;
+  }
+  .site-footer .footer-inner {
+    justify-content: center;
+    text-align: center;
+  }
+}
+form {
+  max-width: 650px;
+}
+form label {
+  display: block;
+  font-weight: bold;
+  margin-top: 14px;
+}
+form input,form select,form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #aab9aa;
+  border-radius: 6px;
+  font: inherit;
+}
+form button {
+  margin-top: 18px;
+  border: 0;
+  cursor: pointer;
+}
+.services>li {
+  margin-bottom: 20px;
+}
+.services ul {
+  list-style-image: url(images/paw.svg);
+}
+/* Responsive nutrition guide */
+.feeding-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.feeding-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  min-width: 0;
+}
+.feeding-card h3 {
+  color: var(--forest);
+  margin-top: 0;
+}
+@media (max-width: 700px) {
+  .feeding-grid {
+    grid-template-columns: 1fr;
+  }
+}
