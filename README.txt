@@ -1,1 +1,1 @@
-PawCare third deliverable. Open index.html. Contact form demonstrates HTML5 validation only. Support service hours are illustrative. Upload the contents of this folder to GitHub Pages.
+PawCare final deliverable. Open index.html. Contact form uses JavaScript validation and does not transmit messages. Support service hours are illustrative. Upload all website files and the images folder to GitHub Pages.

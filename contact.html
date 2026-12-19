@@ -71,11 +71,15 @@
      <p>
       Fields marked * are required. This is a demonstration form; messages are not sent.
      </p>
-     <form action="contact.html" method="get">
-      <label for="name">
-       Full name *
-      </label>
-      <input autocomplete="name" id="name" minlength="2" name="name" required=""/>
+     <form id="contact-form" action="contact.html" method="get">
+      <label for="firstName">First name *</label>
+      <input id="firstName" name="firstName" autocomplete="given-name" required/>
+      <label for="lastName">Last name *</label>
+      <input id="lastName" name="lastName" autocomplete="family-name" required/>
+      <label for="city">City *</label>
+      <input id="city" name="city" autocomplete="address-level2" required/>
+      <label for="zip">ZIP code *</label>
+      <input id="zip" name="zip" autocomplete="postal-code" inputmode="numeric" maxlength="10" required/>
       <label for="email">
        Email *
       </label>
@@ -115,6 +119,7 @@
       <button class="button" type="submit">
        Submit
       </button>
+     <p id="form-status" role="status" aria-live="polite"></p>
      </form>
     </div>
    </section>
@@ -129,5 +134,6 @@
     </p>
    </div>
   </footer>
+ <script src="validation.js" defer></script>
  </body>
 </html>
